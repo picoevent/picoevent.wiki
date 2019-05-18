@@ -6,4 +6,4 @@
   * Flask
   * uwsgi
   * nginx
-* runbook.md
+* See runbook in picoevent/runbook.md for detailed instructions on installing for Ubuntu 18.04 LTS (recommended)
