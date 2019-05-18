@@ -1,1 +1,1 @@
-Welcome to the picoevent wiki!
+* Setting up the database, configuring from the command line
